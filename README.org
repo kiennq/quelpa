@@ -8,10 +8,6 @@
 
 Build and install your Emacs Lisp packages on-the-fly and directly from source.
 
-* News
-- 2022/09/26: Support elpa-devel version scheme (e.x, =0.27.0.20220914.164819=) with =:version-type elpa= in recipes
-- 2021/03/12: Switch default from shallow clone to partial clone for git recipes
-
 * Contents
 :PROPERTIES:
 :TOC:      :include siblings :depth 1 :ignore this :force depth
@@ -38,7 +34,7 @@ Given a recipe in [[https://github.com/melpa/melpa#recipe-format][MELPA's format
 
 =quelpa= can be used in many ways, for example to manage your personal packages, testing development versions of other packages or as a helper when developing a package to test building, compiling and installing it.
 
-To get an idea how to use it to manage your Emacs setup, take a look at the [[https://framagit.org/steckerhalter/steckemacs.el][steckemacs configuration]], which uses [[https://github.com/quelpa/quelpa-use-package][quelpa-use-package]] to integrate with =use-package=.
+To get an idea how to use it to manage your Emacs setup, take a look at the [[https://github.com/steckerhalter/steckemacs][steckemacs configuration]], which uses [[https://github.com/quelpa/quelpa-use-package][quelpa-use-package]] to integrate with =use-package=.
 
 You can build and install packages from (fetcher names in parens): Git (=git=), GitHub (=github=), Bazaar (=bzr=), Mercurial (=hg=), Subversion (=svn=), CVS (=cvs=), Darcs (=darcs=), Fossil (=fossil=) and EmacsWiki (=wiki=)
 
